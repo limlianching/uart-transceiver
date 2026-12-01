@@ -1,0 +1,6 @@
+# simulation outputs
+*.vcd
+*.vvp
+# OpenLane run folders
+runs/
+*.zip
